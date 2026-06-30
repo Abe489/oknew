@@ -1,0 +1,6 @@
+{
+  "name": "Day Trading Journal",
+  "description": "A clean, high-performance journal to track day trades, automatically calculate profit/loss percentages, and visualize trading metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
